@@ -9,7 +9,7 @@
 ```
 $ xcprivacy-lint MyApp.ipa
 
-xcprivacy-lint 0.1.0 · checking MyApp.ipa
+xcprivacy-lint 0.3.1 · checking MyApp.ipa
 
 [ERROR]  Missing required declaration: NSPrivacyAccessedAPICategoryFileTimestamp
          Triggered by symbol `getattrlist` (called in __TEXT section).
@@ -26,7 +26,7 @@ Every iOS app since iOS 17 must ship a `PrivacyInfo.xcprivacy` manifest declarin
 
 ## Status
 
-**v0.2, working.** Parses thin and fat Mach-O (32- and 64-bit, both endiannesses), resolves `.app`, `.ipa`, `.xcframework` and `.xcarchive` inputs, and reports missing declarations, over-declarations and invalid reason codes. The symbol reader is verified against `nm` in the test suite.
+**v0.3, working.** Parses thin and fat Mach-O (32- and 64-bit, both endiannesses), resolves `.app`, `.ipa`, `.xcframework` and `.xcarchive` inputs, and reports missing declarations, over-declarations and invalid reason codes. The symbol reader is verified against `nm` in the test suite.
 
 Category coverage is deliberately narrow (the five categories Apple publishes) and extending it is a one-file PR. See [Contributing](#contributing).
 
@@ -36,7 +36,7 @@ Category coverage is deliberately narrow (the five categories Apple publishes) a
 brew install sentinelden/tap/xcprivacy-lint
 ```
 
-For now, build from source:
+From source:
 
 ```sh
 git clone https://github.com/sentinelden/xcprivacy-lint
@@ -204,4 +204,4 @@ MIT. See [`LICENSE`](./LICENSE).
 
 ## Who builds this
 
-[Sentinel Den](https://sentinelden.com): iOS security research and runtime-defense SDKs from Vancouver, BC. We ship four commercial iOS SDKs ([SentinelSDK](https://sentinelden.com/sdk/sentinel), [CryptoShield](https://sentinelden.com/sdk/cryptoshield), [AgenticGuard](https://sentinelden.com/sdk/agenticguard), [EnclaveVault](https://sentinelden.com/sdk/enclavevault)) and the [Sentinel Studio](https://sentinelden.com/studio) macOS auditor. xcprivacy-lint is our open-source flank: same engineering rigor, MIT-licensed.
+[Sentinel Den](https://sentinelden.com): iOS and Android security SDKs from Vancouver, BC. We ship twelve commercial SDKs ([the catalog](https://sentinelden.com/sdk)) and the [SentinelDen Studio](https://sentinelden.com/audit) macOS auditor. xcprivacy-lint is our open-source flank: same engineering rigor, MIT-licensed.
